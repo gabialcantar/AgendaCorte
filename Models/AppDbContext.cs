@@ -9,5 +9,6 @@ namespace AgendaCorte.Models
         }
 
         public DbSet<Cadastro> Cadastros { get; set; }
+
     }
 }
